@@ -1,6 +1,6 @@
 # erlab-filter
 
-Firmware for a Guition **JC1060P470C_I_W_Y** display (ESP32-P4, 7" 1024×600 touch, Ethernet). The display shows the live status of an **Erlab Captair 483 Smart** filter hood and can change some of its settings.
+Firmware for a Guition **JC1060P470C_I_W_Y** display (ESP32-P4, 7" 1024×600 touch, Ethernet; [AliExpress listing](https://de.aliexpress.com/item/1005010023056143.html)). The display shows the live status of an **Erlab Captair 483 Smart** filter hood and can change some of its settings.
 
 The display talks to the hood over a direct LAN cable. It polls `http://192.168.0.200/status.xml` every 2 s.
 
