@@ -1,0 +1,45 @@
+menu "Captair Display"
+
+    config CAPTAIR_HOST
+        string "IP address of the Captair web server"
+        default "192.168.0.200"
+
+    config CAPTAIR_USER
+        string "User name for the Captair settings pages"
+        default "erlab"
+
+    config CAPTAIR_PASSWORD
+        string "Password for the Captair settings pages"
+        default "smart"
+
+    config CAPTAIR_POLL_MS
+        int "Poll interval for status.xml (ms)"
+        default 2000
+        range 500 60000
+
+    config CAPTAIR_SCREEN_TIMEOUT_MIN
+        int "Minutes the screen stays on after the hood is switched off (or after a touch)"
+        default 10
+        range 1 240
+
+    config CAPTAIR_FILTER_LIFE_YEARS
+        int "Default (highlighted) filter life in the \"Filter gewechselt\" dialog, years"
+        default 5
+        range 2 5
+
+    config CAPTAIR_DHCP_TIMEOUT_S
+        int "Seconds to wait for DHCP before using the static IP"
+        default 6
+        help
+            With a direct cable to the Captair there is no DHCP server,
+            so the display falls back to the static address below.
+
+    config CAPTAIR_STATIC_IP
+        string "Static IP of the display (fallback)"
+        default "192.168.0.201"
+
+    config CAPTAIR_STATIC_NETMASK
+        string "Static netmask"
+        default "255.255.255.0"
+
+endmenu
